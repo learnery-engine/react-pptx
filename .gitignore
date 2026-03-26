@@ -3,3 +3,9 @@ dist
 preview
 !src/preview
 test.pptx
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.sample
+
