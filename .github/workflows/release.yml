@@ -1,6 +1,9 @@
 on:
   workflow_dispatch:
 name: Release
+permissions:
+  contents: read
+  packages: write
 jobs:
   publish:
     name: Build and Publish
